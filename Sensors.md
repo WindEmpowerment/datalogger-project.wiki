@@ -11,9 +11,13 @@
 *Wind Direction*
 
 *Voltage*
+
 **AC Voltage**
+
 **DC Voltage**
 
 *Current*
+
 **AC Current**
+
 **DC Current**
