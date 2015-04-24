@@ -2,7 +2,9 @@
 
 **Work in progress**
 
-**Sensors**
+##Technical information
+
+*Sensors*
 
 **Micro Controller**
 
@@ -23,7 +25,7 @@
 
 ***Ethernet***
 
-**Documentation**
+##Documentation
 
 **Typical Systems**
 
