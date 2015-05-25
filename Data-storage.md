@@ -1,1 +1,1 @@
-**SD card**
+We have chose to use SD card to log the data locally. To have a more stronger system we want have the possibility to save the data on 2 SD cards. Data are the more important for us.
