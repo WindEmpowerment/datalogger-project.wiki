@@ -12,12 +12,12 @@
 
 *Voltage*
 
-**AC Voltage**
+*AC Voltage*
 
-**DC Voltage**
+*DC Voltage*
 
 *Current*
 
-**AC Current**
+*AC Current*
 
-**DC Current**
+*DC Current*
