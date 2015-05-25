@@ -1,6 +1,6 @@
 ## Welcome to the datalogger project wiki from the WindEmpowerment community.
 
-## The fonctionnal diagram of the project
+### The fonctionnal diagram
 This is an overview of the requirements for a data logger for the group Wind Empowerment. This will be used to measure wind resource, DC power and AC power for grid-connected and off-grid wind energy sites.
 ![fonctionnal diagram](http://diagramo.com/editor/raster.php?hash=-QupFm&type=png)
 
