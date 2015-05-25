@@ -1,23 +1,23 @@
 ## Digital sensors
 
-*Wind Speed*
+### Wind Speed
 
-*RPM*
+### RPM
 
 
 
 ## Analog sensors
 
-*Wind Direction*
+### Wind Direction
 
-*Voltage*
+### Voltage
 
-*AC Voltage*
+### AC Voltage
 
-*DC Voltage*
+### DC Voltage
 
-*Current*
+### Current
 
-*AC Current*
+### AC Current
 
-*DC Current*
+### DC Current
