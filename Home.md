@@ -2,7 +2,7 @@
 
 **Work in progress**
 
-http://diagramo.com/data-logger-overview_-QupFm.html
+<iframe src="http://diagramo.com/data-logger-overview_-QupFm.html"></iframe>
 
 
 
